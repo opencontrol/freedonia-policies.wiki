@@ -2,7 +2,7 @@ This document describes how our organization is meeting the requirements for the
 Audit policy.
 
 It goes into much greater detail than the `narrative` of the `AU_policy` in
-https://github.com/pburkholder/freedonia-compliance/blob/master/AU_policy/component.yaml
+https://github.com/opencontrol/freedonia-compliance/blob/master/AU_policy/component.yaml
 
 Since this text is not explicitly embedded into the generated SSP, the contents don't really matter for our demonstration purposes, but the existence of the link does.
 
